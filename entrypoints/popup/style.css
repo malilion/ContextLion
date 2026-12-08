@@ -1,6 +1,43 @@
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+@import 'tailwindcss';
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-lion-50: #fffbeb;
+  --color-lion-100: #fef3c7;
+  --color-lion-200: #fde68a;
+  --color-lion-300: #fcd34d;
+  --color-lion-400: #fbbf24;
+  --color-lion-500: #f59e0b;
+  --color-lion-600: #d97706;
+  --color-lion-700: #b45309;
+  --color-lion-800: #92400e;
+  --color-lion-900: #78350f;
+}
+
+/*
+  Tailwind v4 compatibility: keep v3 defaults for border color,
+  placeholder color, and button cursor.
+*/
+@layer base {
+  *,
+  ::after,
+  ::before,
+  ::backdrop,
+  ::file-selector-button {
+    border-color: var(--color-gray-200, currentcolor);
+  }
+
+  input::placeholder,
+  textarea::placeholder {
+    color: var(--color-gray-400);
+  }
+
+  button:not(:disabled),
+  [role='button']:not(:disabled) {
+    cursor: pointer;
+  }
+}
 
 body {
   width: 380px;

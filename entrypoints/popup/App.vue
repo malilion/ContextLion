@@ -567,7 +567,7 @@ onMounted(async () => {
       class="flex items-center justify-between px-4 py-3 border-b border-gray-800 bg-gray-900/50 shrink-0"
     >
       <div class="flex items-center gap-2">
-        <img src="/icon-32.png" class="w-6 h-6 rounded-md shadow-sm" alt="ContextLion" />
+        <img src="/icon-32.png" class="w-6 h-6 rounded-md shadow-xs" alt="ContextLion" />
         <div class="flex items-center gap-1.5">
           <h1 class="text-sm font-bold tracking-tight text-white">ContextLion</h1>
           <Badge variant="lion">v1.0.0</Badge>
@@ -607,7 +607,7 @@ onMounted(async () => {
           class="py-1.5 px-1.5 rounded-lg font-medium transition-all text-center flex items-center justify-center gap-1"
           :class="
             mode === 'page'
-              ? 'bg-gray-800 text-white shadow-sm'
+              ? 'bg-gray-800 text-white shadow-xs'
               : 'text-gray-400 hover:text-gray-200'
           "
           @click="extractFullPage"
@@ -621,7 +621,7 @@ onMounted(async () => {
           class="py-1.5 px-1.5 rounded-lg font-medium transition-all text-center flex items-center justify-center gap-1"
           :class="
             mode === 'selection'
-              ? 'bg-gray-800 text-white shadow-sm'
+              ? 'bg-gray-800 text-white shadow-xs'
               : 'text-gray-400 hover:text-gray-200'
           "
           @click="extractUserSelection"
@@ -645,7 +645,7 @@ onMounted(async () => {
           class="py-1.5 px-1.5 rounded-lg font-medium transition-all text-center flex items-center justify-center gap-1"
           :class="
             mode === 'pack'
-              ? 'bg-lion-500/20 text-lion-300 border border-lion-500/30 shadow-sm'
+              ? 'bg-lion-500/20 text-lion-300 border border-lion-500/30 shadow-xs'
               : 'text-gray-400 hover:text-gray-200'
           "
           @click="switchToPackMode"
@@ -670,7 +670,7 @@ onMounted(async () => {
                 v-model="packSearchQuery"
                 type="text"
                 placeholder="Filter tabs by title or domain..."
-                class="w-full pl-8 pr-3 py-1.5 bg-gray-900 border border-gray-800 rounded-lg text-xs text-gray-200 placeholder-gray-500 focus:outline-none focus:ring-1 focus:ring-lion-400"
+                class="w-full pl-8 pr-3 py-1.5 bg-gray-900 border border-gray-800 rounded-lg text-xs text-gray-200 placeholder:text-gray-500 focus:outline-hidden focus:ring-1 focus:ring-lion-400"
               />
             </div>
 
@@ -735,13 +735,13 @@ onMounted(async () => {
                     type="checkbox"
                     v-model="tab.isSelected"
                     :disabled="!tab.isExtractable"
-                    class="rounded border-gray-700 text-lion-500 focus:ring-lion-400 bg-gray-800 shrink-0"
+                    class="rounded-sm border-gray-700 text-lion-500 focus:ring-lion-400 bg-gray-800 shrink-0"
                   />
 
                   <img
                     v-if="tab.favIconUrl"
                     :src="tab.favIconUrl"
-                    class="w-3.5 h-3.5 rounded shrink-0 object-contain"
+                    class="w-3.5 h-3.5 rounded-sm shrink-0 object-contain"
                     @error="($event.target as HTMLElement).style.display = 'none'"
                     alt=""
                   />
@@ -782,7 +782,7 @@ onMounted(async () => {
             </div>
             <select
               v-model="selectedPresetId"
-              class="w-full bg-gray-900 border border-gray-800 rounded-lg px-2.5 py-1.5 text-xs text-gray-200 focus:outline-none focus:ring-1 focus:ring-lion-400"
+              class="w-full bg-gray-900 border border-gray-800 rounded-lg px-2.5 py-1.5 text-xs text-gray-200 focus:outline-hidden focus:ring-1 focus:ring-lion-400"
             >
               <option v-for="preset in allPresets" :key="preset.id" :value="preset.id">
                 {{ preset.label }}
@@ -1046,7 +1046,7 @@ onMounted(async () => {
 
             <select
               v-model="selectedPresetId"
-              class="w-full bg-gray-900 border border-gray-800 rounded-lg px-2.5 py-1.5 text-xs text-gray-200 focus:outline-none focus:ring-1 focus:ring-lion-400"
+              class="w-full bg-gray-900 border border-gray-800 rounded-lg px-2.5 py-1.5 text-xs text-gray-200 focus:outline-hidden focus:ring-1 focus:ring-lion-400"
             >
               <option v-for="preset in allPresets" :key="preset.id" :value="preset.id">
                 {{ preset.label }}
@@ -1122,7 +1122,7 @@ onMounted(async () => {
               >
                 <button
                   type="button"
-                  class="flex-1 py-1 rounded font-medium transition-colors text-center"
+                  class="flex-1 py-1 rounded-sm font-medium transition-colors text-center"
                   :class="
                     previewTab === 'ai'
                       ? 'bg-gray-800 text-white'
@@ -1134,7 +1134,7 @@ onMounted(async () => {
                 </button>
                 <button
                   type="button"
-                  class="flex-1 py-1 rounded font-medium transition-colors text-center"
+                  class="flex-1 py-1 rounded-sm font-medium transition-colors text-center"
                   :class="
                     previewTab === 'markdown'
                       ? 'bg-gray-800 text-white'
@@ -1146,7 +1146,7 @@ onMounted(async () => {
                 </button>
                 <button
                   type="button"
-                  class="flex-1 py-1 rounded font-medium transition-colors text-center"
+                  class="flex-1 py-1 rounded-sm font-medium transition-colors text-center"
                   :class="
                     previewTab === 'plain'
                       ? 'bg-gray-800 text-white'
@@ -1188,7 +1188,7 @@ onMounted(async () => {
           <input
             type="checkbox"
             :checked="preferences.includeImages"
-            class="rounded border-gray-700 text-lion-500 focus:ring-lion-400 bg-gray-800"
+            class="rounded-sm border-gray-700 text-lion-500 focus:ring-lion-400 bg-gray-800"
             @change="updatePreference('includeImages', ($event.target as HTMLInputElement).checked)"
           />
         </label>
@@ -1198,7 +1198,7 @@ onMounted(async () => {
           <input
             type="checkbox"
             :checked="preferences.includeLinks"
-            class="rounded border-gray-700 text-lion-500 focus:ring-lion-400 bg-gray-800"
+            class="rounded-sm border-gray-700 text-lion-500 focus:ring-lion-400 bg-gray-800"
             @change="updatePreference('includeLinks', ($event.target as HTMLInputElement).checked)"
           />
         </label>
@@ -1211,7 +1211,7 @@ onMounted(async () => {
           <input
             type="checkbox"
             :checked="preferences.normalizeHeadings"
-            class="rounded border-gray-700 text-lion-500 focus:ring-lion-400 bg-gray-800"
+            class="rounded-sm border-gray-700 text-lion-500 focus:ring-lion-400 bg-gray-800"
             @change="
               updatePreference('normalizeHeadings', ($event.target as HTMLInputElement).checked)
             "
@@ -1242,7 +1242,7 @@ onMounted(async () => {
         <div class="flex gap-1 bg-gray-900 p-0.5 rounded-lg border border-gray-800 text-[11px]">
           <button
             type="button"
-            class="px-2.5 py-0.5 rounded font-medium transition-colors"
+            class="px-2.5 py-0.5 rounded-sm font-medium transition-colors"
             :class="
               historyFilter === 'all'
                 ? 'bg-gray-800 text-white'
@@ -1254,7 +1254,7 @@ onMounted(async () => {
           </button>
           <button
             type="button"
-            class="px-2.5 py-0.5 rounded font-medium transition-colors flex items-center gap-1"
+            class="px-2.5 py-0.5 rounded-sm font-medium transition-colors flex items-center gap-1"
             :class="
               historyFilter === 'favorites'
                 ? 'bg-gray-800 text-amber-300'

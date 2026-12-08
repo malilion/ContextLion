@@ -25,7 +25,7 @@ defineEmits<{
     type="button"
     :disabled="disabled || loading"
     :class="[
-      'inline-flex items-center justify-center font-medium rounded-lg transition-colors focus:outline-none focus:ring-2 focus:ring-lion-400 focus:ring-offset-2 focus:ring-offset-gray-900 disabled:opacity-50 disabled:cursor-not-allowed select-none',
+      'inline-flex items-center justify-center font-medium rounded-lg transition-colors focus:outline-hidden focus:ring-2 focus:ring-lion-400 focus:ring-offset-2 focus:ring-offset-gray-900 disabled:opacity-50 disabled:cursor-not-allowed select-none',
       // Block
       block ? 'w-full' : '',
       // Sizes
@@ -34,7 +34,7 @@ defineEmits<{
       size === 'lg' ? 'px-4 py-2.5 text-base gap-2.5' : '',
       // Variants
       variant === 'primary'
-        ? 'bg-lion-500 hover:bg-lion-600 active:bg-lion-700 text-gray-950 font-semibold shadow-sm'
+        ? 'bg-lion-500 hover:bg-lion-600 active:bg-lion-700 text-gray-950 font-semibold shadow-xs'
         : '',
       variant === 'secondary'
         ? 'bg-gray-800 hover:bg-gray-700 active:bg-gray-600 text-gray-100 border border-gray-700'

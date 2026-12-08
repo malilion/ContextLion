@@ -234,7 +234,7 @@ onMounted(async () => {
             </label>
             <select
               :value="preferences.defaultCopyFormat"
-              class="w-full bg-gray-800 border border-gray-700 rounded-lg px-3 py-2 text-sm text-gray-100 focus:outline-none focus:ring-2 focus:ring-lion-400"
+              class="w-full bg-gray-800 border border-gray-700 rounded-lg px-3 py-2 text-sm text-gray-100 focus:outline-hidden focus:ring-2 focus:ring-lion-400"
               @change="
                 handleSavePreference(
                   'defaultCopyFormat',
@@ -258,7 +258,7 @@ onMounted(async () => {
             </label>
             <select
               :value="preferences.defaultPromptPreset"
-              class="w-full bg-gray-800 border border-gray-700 rounded-lg px-3 py-2 text-sm text-gray-100 focus:outline-none focus:ring-2 focus:ring-lion-400"
+              class="w-full bg-gray-800 border border-gray-700 rounded-lg px-3 py-2 text-sm text-gray-100 focus:outline-hidden focus:ring-2 focus:ring-lion-400"
               @change="
                 handleSavePreference(
                   'defaultPromptPreset',
@@ -294,7 +294,7 @@ onMounted(async () => {
             <input
               type="checkbox"
               :checked="preferences.includeImages"
-              class="w-4 h-4 rounded border-gray-700 text-lion-500 focus:ring-lion-400 bg-gray-800"
+              class="w-4 h-4 rounded-sm border-gray-700 text-lion-500 focus:ring-lion-400 bg-gray-800"
               @change="
                 handleSavePreference('includeImages', ($event.target as HTMLInputElement).checked)
               "
@@ -311,7 +311,7 @@ onMounted(async () => {
             <input
               type="checkbox"
               :checked="preferences.includeLinks"
-              class="w-4 h-4 rounded border-gray-700 text-lion-500 focus:ring-lion-400 bg-gray-800"
+              class="w-4 h-4 rounded-sm border-gray-700 text-lion-500 focus:ring-lion-400 bg-gray-800"
               @change="
                 handleSavePreference('includeLinks', ($event.target as HTMLInputElement).checked)
               "
@@ -330,7 +330,7 @@ onMounted(async () => {
             <input
               type="checkbox"
               :checked="preferences.normalizeHeadings"
-              class="w-4 h-4 rounded border-gray-700 text-lion-500 focus:ring-lion-400 bg-gray-800"
+              class="w-4 h-4 rounded-sm border-gray-700 text-lion-500 focus:ring-lion-400 bg-gray-800"
               @change="
                 handleSavePreference(
                   'normalizeHeadings',
@@ -457,7 +457,7 @@ onMounted(async () => {
               v-model="historySearch"
               type="text"
               placeholder="Search history by title or URL..."
-              class="w-full pl-9 pr-3 py-1.5 bg-gray-800 border border-gray-700 rounded-lg text-xs text-gray-100 placeholder-gray-500 focus:outline-none focus:ring-1 focus:ring-lion-400"
+              class="w-full pl-9 pr-3 py-1.5 bg-gray-800 border border-gray-700 rounded-lg text-xs text-gray-100 placeholder:text-gray-500 focus:outline-hidden focus:ring-1 focus:ring-lion-400"
             />
           </div>
 
@@ -466,7 +466,7 @@ onMounted(async () => {
           >
             <button
               type="button"
-              class="px-3 py-1 rounded font-medium transition-colors"
+              class="px-3 py-1 rounded-sm font-medium transition-colors"
               :class="
                 historyFilter === 'all'
                   ? 'bg-gray-700 text-white'
@@ -478,7 +478,7 @@ onMounted(async () => {
             </button>
             <button
               type="button"
-              class="px-3 py-1 rounded font-medium transition-colors flex items-center gap-1"
+              class="px-3 py-1 rounded-sm font-medium transition-colors flex items-center gap-1"
               :class="
                 historyFilter === 'favorites'
                   ? 'bg-gray-700 text-amber-300'
@@ -592,7 +592,7 @@ onMounted(async () => {
                 v-model="newPromptLabel"
                 type="text"
                 placeholder="e.g. Translate to Japanese"
-                class="w-full bg-gray-800 border border-gray-700 rounded-lg px-3 py-2 text-sm text-gray-100 focus:outline-none focus:ring-2 focus:ring-lion-400"
+                class="w-full bg-gray-800 border border-gray-700 rounded-lg px-3 py-2 text-sm text-gray-100 focus:outline-hidden focus:ring-2 focus:ring-lion-400"
               />
             </div>
 
@@ -602,7 +602,7 @@ onMounted(async () => {
                 v-model="newPromptDesc"
                 type="text"
                 placeholder="Brief summary of what this prompt does"
-                class="w-full bg-gray-800 border border-gray-700 rounded-lg px-3 py-2 text-sm text-gray-100 focus:outline-none focus:ring-2 focus:ring-lion-400"
+                class="w-full bg-gray-800 border border-gray-700 rounded-lg px-3 py-2 text-sm text-gray-100 focus:outline-hidden focus:ring-2 focus:ring-lion-400"
               />
             </div>
 
@@ -612,7 +612,7 @@ onMounted(async () => {
                 v-model="newPromptInstruction"
                 rows="4"
                 placeholder="e.g. Translate this technical content accurately into natural Japanese suitable for software engineers."
-                class="w-full bg-gray-800 border border-gray-700 rounded-lg px-3 py-2 text-sm text-gray-100 focus:outline-none focus:ring-2 focus:ring-lion-400 leading-relaxed"
+                class="w-full bg-gray-800 border border-gray-700 rounded-lg px-3 py-2 text-sm text-gray-100 focus:outline-hidden focus:ring-2 focus:ring-lion-400 leading-relaxed"
               ></textarea>
             </div>
           </div>

@@ -42,7 +42,7 @@ defineEmits<{
 
       <button
         type="button"
-        class="ml-1 text-gray-400 hover:text-white p-0.5 rounded"
+        class="ml-1 text-gray-400 hover:text-white p-0.5 rounded-sm"
         @click="$emit('close')"
       >
         <X class="w-3.5 h-3.5" />

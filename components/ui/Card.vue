@@ -11,7 +11,7 @@ withDefaults(defineProps<Props>(), {
 <template>
   <div
     :class="[
-      'bg-gray-900 border border-gray-800 rounded-xl shadow-sm text-gray-100 overflow-hidden',
+      'bg-gray-900 border border-gray-800 rounded-xl shadow-xs text-gray-100 overflow-hidden',
       padding === 'none' ? 'p-0' : '',
       padding === 'sm' ? 'p-3' : '',
       padding === 'md' ? 'p-4' : '',
