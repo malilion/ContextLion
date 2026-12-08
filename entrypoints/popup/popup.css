@@ -1,0 +1,5 @@
+/* Popup-only sizing; the options page shares style.css and must stay fluid. */
+body {
+  width: 380px;
+  min-height: 480px;
+}
