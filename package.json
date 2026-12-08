@@ -57,7 +57,7 @@
     "tailwindcss": "^3.4.17",
     "typescript": "^5.7.3",
     "vitest": "^4.1.12",
-    "vue-tsc": "^2.2.0",
+    "vue-tsc": "^3.4.0",
     "wxt": "0.21.4"
   }
 }
