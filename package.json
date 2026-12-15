@@ -45,7 +45,7 @@
     "@playwright/test": "^1.65.2",
     "@tailwindcss/postcss": "^4.3.5",
     "@types/chrome": "^0.3.10",
-    "@types/node": "^22.13.4",
+    "@types/node": "^26.6.12",
     "@types/turndown": "^5.0.6",
     "@vitejs/plugin-vue": "^6.1.1",
     "@vue/compiler-sfc": "^3.5.47",
