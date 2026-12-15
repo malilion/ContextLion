@@ -58,13 +58,13 @@ importers:
         version: 5.0.6
       '@vitejs/plugin-vue':
         specifier: ^6.1.1
-        version: 6.1.1(vite@6.4.5(@types/node@22.20.1)(jiti@2.7.0)(lightningcss@1.33.0))(vue@3.5.47(typescript@5.9.3))
+        version: 6.1.1(vite@6.4.6(@types/node@22.20.1)(jiti@2.7.0)(lightningcss@1.33.0))(vue@3.5.47(typescript@5.9.3))
       '@vue/compiler-sfc':
         specifier: ^3.5.47
         version: 3.5.47
       '@wxt-dev/module-vue':
         specifier: ^1.0.3
-        version: 1.0.3(vite@6.4.5(@types/node@22.20.1)(jiti@2.7.0)(lightningcss@1.33.0))(vue@3.5.47(typescript@5.9.3))(wxt@0.21.5(esbuild@0.25.12)(eslint@9.39.5(jiti@2.7.0)(supports-color@7.2.0))(rolldown@1.2.16)(rollup@4.63.1)(typescript@5.9.3)(vite@6.4.5(@types/node@22.20.1)(jiti@2.7.0)(lightningcss@1.33.0)))
+        version: 1.0.3(vite@6.4.6(@types/node@22.20.1)(jiti@2.7.0)(lightningcss@1.33.0))(vue@3.5.47(typescript@5.9.3))(wxt@0.21.5(esbuild@0.25.12)(eslint@9.39.5(jiti@2.7.0)(supports-color@7.2.0))(rolldown@1.2.16)(rollup@4.63.1)(typescript@5.9.3)(vite@6.4.6(@types/node@22.20.1)(jiti@2.7.0)(lightningcss@1.33.0)))
       eslint:
         specifier: ^9.20.1
         version: 9.39.5(jiti@2.7.0)(supports-color@7.2.0)
@@ -85,13 +85,13 @@ importers:
         version: 5.9.3
       vitest:
         specifier: ^4.1.12
-        version: 4.1.12(@types/node@22.20.1)(happy-dom@21.0.4)(vite@6.4.5(@types/node@22.20.1)(jiti@2.7.0)(lightningcss@1.33.0))
+        version: 4.1.12(@types/node@22.20.1)(happy-dom@21.0.4)(vite@6.4.6(@types/node@22.20.1)(jiti@2.7.0)(lightningcss@1.33.0))
       vue-tsc:
         specifier: ^3.4.0
         version: 3.4.1(typescript@5.9.3)
       wxt:
         specifier: 0.21.5
-        version: 0.21.5(esbuild@0.25.12)(eslint@9.39.5(jiti@2.7.0)(supports-color@7.2.0))(rolldown@1.2.16)(rollup@4.63.1)(typescript@5.9.3)(vite@6.4.5(@types/node@22.20.1)(jiti@2.7.0)(lightningcss@1.33.0))
+        version: 0.21.5(esbuild@0.25.12)(eslint@9.39.5(jiti@2.7.0)(supports-color@7.2.0))(rolldown@1.2.16)(rollup@4.63.1)(typescript@5.9.3)(vite@6.4.6(@types/node@22.20.1)(jiti@2.7.0)(lightningcss@1.33.0))
 
 packages:
 
@@ -1779,8 +1779,8 @@ packages:
   uri-js@4.4.1:
     resolution: {integrity: sha512-7rKUyy33Q1yc98pQ1DAmLtwX109F7TIfWlW1Ydo8Wl1ii1SeHieeh0HHfPeL2fMXK6z0s8ecKs9frCuLJvndBg==}
 
-  vite@6.4.5:
-    resolution: {integrity: sha512-4enwjFfi4IwtEh0w+jPzpLVOFQiPHmmzPxcHXQOyEur47o6u0jE573DmGpjA+7irXoMLYRZD5ZaFUEneS3abPg==}
+  vite@6.4.6:
+    resolution: {integrity: sha512-RtsraAwEG68idOA6iUOoIpOlcSKROnf815aIq9qHTSrDNpLoBrBa12suyfcEd8qn0xwOVQI1Yhm1GbmTjF600A==}
     engines: {node: ^18.0.0 || ^20.0.0 || >=22.0.0}
     hasBin: true
     peerDependencies:
@@ -2401,10 +2401,10 @@ snapshots:
     dependencies:
       '@types/node': 22.20.1
 
-  '@vitejs/plugin-vue@6.1.1(vite@6.4.5(@types/node@22.20.1)(jiti@2.7.0)(lightningcss@1.33.0))(vue@3.5.47(typescript@5.9.3))':
+  '@vitejs/plugin-vue@6.1.1(vite@6.4.6(@types/node@22.20.1)(jiti@2.7.0)(lightningcss@1.33.0))(vue@3.5.47(typescript@5.9.3))':
     dependencies:
       '@rolldown/pluginutils': 1.1.1
-      vite: 6.4.5(@types/node@22.20.1)(jiti@2.7.0)(lightningcss@1.33.0)
+      vite: 6.4.6(@types/node@22.20.1)(jiti@2.7.0)(lightningcss@1.33.0)
       vue: 3.5.47(typescript@5.9.3)
 
   '@vitest/expect@4.1.12':
@@ -2416,13 +2416,13 @@ snapshots:
       chai: 6.3.0
       tinyrainbow: 3.2.0
 
-  '@vitest/mocker@4.1.12(vite@6.4.5(@types/node@22.20.1)(jiti@2.7.0)(lightningcss@1.33.0))':
+  '@vitest/mocker@4.1.12(vite@6.4.6(@types/node@22.20.1)(jiti@2.7.0)(lightningcss@1.33.0))':
     dependencies:
       '@vitest/spy': 4.1.12
       estree-walker: 3.0.3
       magic-string: 0.30.21
     optionalDependencies:
-      vite: 6.4.5(@types/node@22.20.1)(jiti@2.7.0)(lightningcss@1.33.0)
+      vite: 6.4.6(@types/node@22.20.1)(jiti@2.7.0)(lightningcss@1.33.0)
 
   '@vitest/pretty-format@4.1.12':
     dependencies:
@@ -2583,10 +2583,10 @@ snapshots:
       '@types/filesystem': 0.0.36
       '@types/har-format': 1.2.16
 
-  '@wxt-dev/module-vue@1.0.3(vite@6.4.5(@types/node@22.20.1)(jiti@2.7.0)(lightningcss@1.33.0))(vue@3.5.47(typescript@5.9.3))(wxt@0.21.5(esbuild@0.25.12)(eslint@9.39.5(jiti@2.7.0)(supports-color@7.2.0))(rolldown@1.2.16)(rollup@4.63.1)(typescript@5.9.3)(vite@6.4.5(@types/node@22.20.1)(jiti@2.7.0)(lightningcss@1.33.0)))':
+  '@wxt-dev/module-vue@1.0.3(vite@6.4.6(@types/node@22.20.1)(jiti@2.7.0)(lightningcss@1.33.0))(vue@3.5.47(typescript@5.9.3))(wxt@0.21.5(esbuild@0.25.12)(eslint@9.39.5(jiti@2.7.0)(supports-color@7.2.0))(rolldown@1.2.16)(rollup@4.63.1)(typescript@5.9.3)(vite@6.4.6(@types/node@22.20.1)(jiti@2.7.0)(lightningcss@1.33.0)))':
     dependencies:
-      '@vitejs/plugin-vue': 6.1.1(vite@6.4.5(@types/node@22.20.1)(jiti@2.7.0)(lightningcss@1.33.0))(vue@3.5.47(typescript@5.9.3))
-      wxt: 0.21.5(esbuild@0.25.12)(eslint@9.39.5(jiti@2.7.0)(supports-color@7.2.0))(rolldown@1.2.16)(rollup@4.63.1)(typescript@5.9.3)(vite@6.4.5(@types/node@22.20.1)(jiti@2.7.0)(lightningcss@1.33.0))
+      '@vitejs/plugin-vue': 6.1.1(vite@6.4.6(@types/node@22.20.1)(jiti@2.7.0)(lightningcss@1.33.0))(vue@3.5.47(typescript@5.9.3))
+      wxt: 0.21.5(esbuild@0.25.12)(eslint@9.39.5(jiti@2.7.0)(supports-color@7.2.0))(rolldown@1.2.16)(rollup@4.63.1)(typescript@5.9.3)(vite@6.4.6(@types/node@22.20.1)(jiti@2.7.0)(lightningcss@1.33.0))
     transitivePeerDependencies:
       - vite
       - vue
@@ -3389,7 +3389,7 @@ snapshots:
 
   undici-types@6.21.0: {}
 
-  unimport@6.4.0(esbuild@0.25.12)(rolldown@1.2.16)(rollup@4.63.1)(vite@6.4.5(@types/node@22.20.1)(jiti@2.7.0)(lightningcss@1.33.0)):
+  unimport@6.4.0(esbuild@0.25.12)(rolldown@1.2.16)(rollup@4.63.1)(vite@6.4.6(@types/node@22.20.1)(jiti@2.7.0)(lightningcss@1.33.0)):
     dependencies:
       acorn: 8.18.0
       escape-string-regexp: 5.0.0
@@ -3403,7 +3403,7 @@ snapshots:
       scule: 1.3.0
       strip-literal: 4.0.0
       tinyglobby: 0.2.17
-      unplugin: 3.3.0(esbuild@0.25.12)(rolldown@1.2.16)(rollup@4.63.1)(vite@6.4.5(@types/node@22.20.1)(jiti@2.7.0)(lightningcss@1.33.0))
+      unplugin: 3.3.0(esbuild@0.25.12)(rolldown@1.2.16)(rollup@4.63.1)(vite@6.4.6(@types/node@22.20.1)(jiti@2.7.0)(lightningcss@1.33.0))
       unplugin-utils: 0.3.2
     optionalDependencies:
       rolldown: 1.2.16
@@ -3422,7 +3422,7 @@ snapshots:
       pathe: 2.0.3
       picomatch: 4.0.7
 
-  unplugin@3.3.0(esbuild@0.25.12)(rolldown@1.2.16)(rollup@4.63.1)(vite@6.4.5(@types/node@22.20.1)(jiti@2.7.0)(lightningcss@1.33.0)):
+  unplugin@3.3.0(esbuild@0.25.12)(rolldown@1.2.16)(rollup@4.63.1)(vite@6.4.6(@types/node@22.20.1)(jiti@2.7.0)(lightningcss@1.33.0)):
     dependencies:
       '@jridgewell/remapping': 2.3.5
       picomatch: 4.0.7
@@ -3431,13 +3431,13 @@ snapshots:
       esbuild: 0.25.12
       rolldown: 1.2.16
       rollup: 4.63.1
-      vite: 6.4.5(@types/node@22.20.1)(jiti@2.7.0)(lightningcss@1.33.0)
+      vite: 6.4.6(@types/node@22.20.1)(jiti@2.7.0)(lightningcss@1.33.0)
 
   uri-js@4.4.1:
     dependencies:
       punycode: 2.3.1
 
-  vite@6.4.5(@types/node@22.20.1)(jiti@2.7.0)(lightningcss@1.33.0):
+  vite@6.4.6(@types/node@22.20.1)(jiti@2.7.0)(lightningcss@1.33.0):
     dependencies:
       esbuild: 0.25.12
       fdir: 6.5.0(picomatch@4.0.7)
@@ -3451,10 +3451,10 @@ snapshots:
       jiti: 2.7.0
       lightningcss: 1.33.0
 
-  vitest@4.1.12(@types/node@22.20.1)(happy-dom@21.0.4)(vite@6.4.5(@types/node@22.20.1)(jiti@2.7.0)(lightningcss@1.33.0)):
+  vitest@4.1.12(@types/node@22.20.1)(happy-dom@21.0.4)(vite@6.4.6(@types/node@22.20.1)(jiti@2.7.0)(lightningcss@1.33.0)):
     dependencies:
       '@vitest/expect': 4.1.12
-      '@vitest/mocker': 4.1.12(vite@6.4.5(@types/node@22.20.1)(jiti@2.7.0)(lightningcss@1.33.0))
+      '@vitest/mocker': 4.1.12(vite@6.4.6(@types/node@22.20.1)(jiti@2.7.0)(lightningcss@1.33.0))
       '@vitest/pretty-format': 4.1.12
       '@vitest/runner': 4.1.12
       '@vitest/snapshot': 4.1.12
@@ -3471,7 +3471,7 @@ snapshots:
       tinyexec: 1.3.1
       tinyglobby: 0.2.17
       tinyrainbow: 3.2.0
-      vite: 6.4.5(@types/node@22.20.1)(jiti@2.7.0)(lightningcss@1.33.0)
+      vite: 6.4.6(@types/node@22.20.1)(jiti@2.7.0)(lightningcss@1.33.0)
       why-is-node-running: 2.3.0
     optionalDependencies:
       '@types/node': 22.20.1
@@ -3531,7 +3531,7 @@ snapshots:
 
   ws@8.23.1: {}
 
-  wxt@0.21.5(esbuild@0.25.12)(eslint@9.39.5(jiti@2.7.0)(supports-color@7.2.0))(rolldown@1.2.16)(rollup@4.63.1)(typescript@5.9.3)(vite@6.4.5(@types/node@22.20.1)(jiti@2.7.0)(lightningcss@1.33.0)):
+  wxt@0.21.5(esbuild@0.25.12)(eslint@9.39.5(jiti@2.7.0)(supports-color@7.2.0))(rolldown@1.2.16)(rollup@4.63.1)(typescript@5.9.3)(vite@6.4.6(@types/node@22.20.1)(jiti@2.7.0)(lightningcss@1.33.0)):
     dependencies:
       '@1natsu/wait-element': 5.0.0
       '@aklinker1/rollup-plugin-visualizer': 5.12.0(rollup@4.63.1)
@@ -3560,8 +3560,8 @@ snapshots:
       tiny-open: 1.3.0
       tinyexec: 1.3.1
       tinyglobby: 0.2.17
-      unimport: 6.4.0(esbuild@0.25.12)(rolldown@1.2.16)(rollup@4.63.1)(vite@6.4.5(@types/node@22.20.1)(jiti@2.7.0)(lightningcss@1.33.0))
-      vite: 6.4.5(@types/node@22.20.1)(jiti@2.7.0)(lightningcss@1.33.0)
+      unimport: 6.4.0(esbuild@0.25.12)(rolldown@1.2.16)(rollup@4.63.1)(vite@6.4.6(@types/node@22.20.1)(jiti@2.7.0)(lightningcss@1.33.0))
+      vite: 6.4.6(@types/node@22.20.1)(jiti@2.7.0)(lightningcss@1.33.0)
     optionalDependencies:
       eslint: 9.39.5(jiti@2.7.0)(supports-color@7.2.0)
       typescript: 5.9.3
